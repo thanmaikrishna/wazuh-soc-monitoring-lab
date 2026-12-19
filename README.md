@@ -79,9 +79,6 @@ which were **not** implemented) is in [docs/design.md](docs/design.md).
 | ![Agent details](docs/screenshots/09-agent-details-mitre-pci.png) | ![Agents](docs/screenshots/10-agents-status.png) |
 | ![Terminal](docs/screenshots/11-agent-connectivity-terminal.png) | |
 
-Screenshots 1-6 are frames from the demo video (June 2026). Screenshots 7-11 were taken
-during setup (March-April 2026): agent registration, the connectivity check
-(`nc -zv <server> 1514`), and the agent reconnecting after the server was unavailable.
 
 ## How to reproduce
 
