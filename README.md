@@ -8,6 +8,9 @@ Final-year project, 2025-26. Built and documented by me.
 
 **Demo video:** [demo/wazuh-soc-lab-demo.mp4](demo/wazuh-soc-lab-demo.mp4) (about 4 minutes)
 
+https://github.com/user-attachments/assets/8fe636b4-69e1-43e8-b996-eb8a995837ac
+
+
 ## Contents
 
 - [Overview](#overview)
